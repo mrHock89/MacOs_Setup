@@ -15,6 +15,10 @@ echo >> "$HOME/.zprofile"
 echo 'eval "$(/opt/homebrew/bin/brew shellenv zsh)"' >> "$HOME/.zprofile"
 eval "$(/opt/homebrew/bin/brew shellenv zsh)"
 ```
-
-
 ## 2. Usefull Apps:
+### Utilities:
+```
+1. raycast
+2. mos
+3. linearmouse
+```
