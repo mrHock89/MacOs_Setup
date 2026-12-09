@@ -1,12 +1,14 @@
-# MacOs_Setup
-This a repo to setup macos for beginners and developers
+# macOS Setup
 
-#1.Homebrew setup:
-## Install:
->`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
-## Add to the path:
->```
-echo >> /Users/pika67/.zprofile
-echo 'eval "$(/opt/homebrew/bin/brew shellenv zsh)"' >> /Users/pika67/.zprofile
+A repository to help beginners and developers set up macOS.
+
+## 1. Homebrew Setup
+
+### Install
+Run the following command in your terminal to install Homebrew:
+
+```bash
+/bin/bash -c "$(curl -fsSL [https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh](https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh))"
+echo >> "$HOME/.zprofile"
+echo 'eval "$(/opt/homebrew/bin/brew shellenv zsh)"' >> "$HOME/.zprofile"
 eval "$(/opt/homebrew/bin/brew shellenv zsh)"
-```
