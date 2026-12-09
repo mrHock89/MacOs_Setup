@@ -12,6 +12,7 @@ Run the following command in your terminal to install Homebrew:
 echo >> "$HOME/.zprofile"
 echo 'eval "$(/opt/homebrew/bin/brew shellenv zsh)"' >> "$HOME/.zprofile"
 eval "$(/opt/homebrew/bin/brew shellenv zsh)"
+```
 
 
 ## 2. Usefull Apps:
