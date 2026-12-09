@@ -2,9 +2,9 @@
 
 A repository to help beginners and developers set up macOS.
 
-## 1. Homebrew Setup
+## 1. Homebrew Setup:
 
-### Install
+### Install:
 Run the following command in your terminal to install Homebrew:
 
 ```bash
@@ -12,3 +12,6 @@ Run the following command in your terminal to install Homebrew:
 echo >> "$HOME/.zprofile"
 echo 'eval "$(/opt/homebrew/bin/brew shellenv zsh)"' >> "$HOME/.zprofile"
 eval "$(/opt/homebrew/bin/brew shellenv zsh)"
+
+
+## 2. Usefull Apps:
